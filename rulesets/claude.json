@@ -3,7 +3,8 @@
   "rules": [
     {
       "domain": [
-        "lcdn-locator.apple.com"
+        "lcdn-locator.apple.com",
+        "www.tparts.com"
       ],
       "domain_suffix": [
         "docker.io",
