@@ -43,7 +43,8 @@
         "smoothswingapp.com",
         "mailplug.com",
         "airtcp.pro",
-        "golfcam.app"
+        "golfcam.app",
+        "nnyy.in"
       ],
       "domain_regex": ["^xn--.*\\.com$"],
       "domain_keyword": ["shopify", "paddle", "cloudflare", "cleantechnica", "worldmonitor", "giffgaff", "z-library","capcut"]
