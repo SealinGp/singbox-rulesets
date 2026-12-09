@@ -47,7 +47,7 @@
         "nnyy.in"
       ],
       "domain_regex": ["^xn--.*\\.com$"],
-      "domain_keyword": ["paddle", "cloudflare", "cleantechnica", "worldmonitor", "giffgaff", "z-library","capcut"]
+      "domain_keyword": ["paddle", "cleantechnica", "worldmonitor", "giffgaff", "z-library","capcut"]
     }
   ]
 }
