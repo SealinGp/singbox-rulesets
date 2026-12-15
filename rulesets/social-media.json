@@ -1,0 +1,53 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "behance.net",
+        "cdninstagram.com",
+        "discord.com",
+        "discord.gg",
+        "discord.media",
+        "discordapp.com",
+        "discordapp.net",
+        "discuss.com.hk",
+        "facebook.com",
+        "facebook.net",
+        "fb.com",
+        "fb.me",
+        "fb.watch",
+        "fbcdn.net",
+        "fbsbx.com",
+        "ig.me",
+        "instagram.com",
+        "m.me",
+        "messenger.com",
+        "meta.com",
+        "pin.it",
+        "pinimg.com",
+        "pinterest.com",
+        "redd.it",
+        "reddit.com",
+        "redditmedia.com",
+        "redditstatic.com",
+        "t.co",
+        "telega.info",
+        "telega.me",
+        "threads.com",
+        "threads.net",
+        "tiktok.com",
+        "tiktokcdn.com",
+        "tiktokv.com",
+        "ttwstatic.com",
+        "twimg.com",
+        "twitter.com",
+        "uwants.com",
+        "wa.me",
+        "whatsapp.com",
+        "whatsapp.net",
+        "x.com"
+      ],
+      "domain_keyword": ["behance", "instagram", "tiktok", "whatsapp"]
+    }
+  ]
+}
