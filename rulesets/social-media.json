@@ -35,9 +35,6 @@
         "telega.me",
         "threads.com",
         "threads.net",
-        "tiktok.com",
-        "tiktokcdn.com",
-        "tiktokv.com",
         "ttwstatic.com",
         "twimg.com",
         "twitter.com",
@@ -47,7 +44,7 @@
         "whatsapp.net",
         "x.com"
       ],
-      "domain_keyword": ["behance", "instagram", "tiktok", "whatsapp"]
+      "domain_keyword": ["behance", "instagram", "whatsapp"]
     }
   ]
 }
